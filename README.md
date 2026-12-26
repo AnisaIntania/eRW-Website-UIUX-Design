@@ -1,9 +1,9 @@
-# eRW – Website UI/UX Design
+# e-RW – Website UI/UX Design
 
 **Digital Solutions for a Better Community**
 
 ## About the Project
-eRW is a website design project focused on providing a digital platform for neighborhood communities. The design aims to make information and community services easier to access through a simple and organized interface.
+e-RW is a website design project focused on providing a digital platform for neighborhood communities. The design aims to make information and community services easier to access through a simple and organized interface.
 
 ## Design Goals
 - Create an accessible and user-friendly website.
@@ -26,7 +26,7 @@ eRW is a website design project focused on providing a digital platform for neig
 ![eRW Preview](assets/preview.png)
 
 ## Figma Prototype
-[View eRW Design](https://www.figma.com/design/XiZTTjMCocBK5MFkKv7lGM/e-RW?node-id=73-47&t=15FPRkJhMoUJKKhy-1)
+[View e-RW Design](https://www.figma.com/design/XiZTTjMCocBK5MFkKv7lGM/e-RW?node-id=73-47&t=15FPRkJhMoUJKKhy-1)
 
 ## Project Information
 - Category: UI/UX Design
